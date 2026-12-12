@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Deck — Ashes of Cindervault</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">EMBER DECK</div>
+    <div class="stat" id="stat-hp" title="Health"></div>
+    <div class="stat" id="stat-gold" title="Gold"></div>
+    <div class="stat" id="stat-floor" title="Floor"></div>
+    <div class="stat relics" id="stat-relics" title="Relics"></div>
+    <button id="btn-deck" class="topbtn">Deck <span id="deck-count"></span></button>
+    <button id="btn-sound" class="topbtn">Sound: On</button>
+  </header>
+  <main id="stage"></main>
+  <div id="overlay" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
